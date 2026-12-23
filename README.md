@@ -102,7 +102,7 @@ Model kişileri riske göre sıralayabiliyor, ancak tek bir kişi hakkında kesi
 ## Sınırlılıklar
 
 - Veri ABD'ye ait; sonuçlar Türkiye'ye doğrudan taşınamaz.
-- Bilgiler büyük ölçüde kişilerin beyanına dayanıyor.
+- Bilgiler büyük ölçüde kişilerin beyanına dayanmaktadır.
 - İkinci yılda araştırmadan ayrılanlar analizde yok.
 - Kronik tanı sorularının bir kısmı ertesi yılın başındaki görüşmede sorulmuş olabilir. Bu grup çıkarıldığında test ROC-AUC değeri 0,733 yerine 0,727 oluyor.
 - Oranlar örnekleme aittir, ABD nüfusu için tahmin değildir.

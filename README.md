@@ -5,6 +5,11 @@ Makine Öğrenmesi ve Veri Madenciliği dersleri için hazırlanmış dönem pro
 1. **Örüntüler (veri madenciliği):** Yetişkinler hangi hastalık ve sağlık hizmeti kullanım profillerine ayrılıyor?
 2. **Tahmin (makine öğrenmesi):** Bir kişinin bu yılki bilgilerinden, ertesi yıl acile gidip gitmeyeceği tahmin edilebilir mi?
 
+## Hazırlayanlar
+
+- Kadir Can Yılmaz ([@zKadir12](https://github.com/zKadir12))
+- Ömürhan Meşe ([@omurhan1907](https://github.com/omurhan1907))
+
 ## Dosyalar
 
 | Dosya | İçerik |
